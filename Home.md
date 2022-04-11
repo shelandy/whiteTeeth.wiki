@@ -2,7 +2,7 @@ Welcome to the whiteTooth (白牙) wiki!
 
 白牙是一個loop/鼓點機器/midi 控制器設計
 
-我想要有個好用小巧的 loop/鼓點機器/midi 控制器可以隨身攜帶，所以我可以作到類似像 Reinhardt Buhr [Reinhardt Buhr Looping & Multi Instrumentalist](https://www.youtube.com/watch?v=uB6pYdO7Dr8) 那樣多重樂器 looping
+我想要有個好用小巧的 loop/鼓點機器/midi 控制器可以隨身攜帶，所以我可以作到類似像 [Reinhardt Buhr Looping & Multi Instrumentalist](https://www.youtube.com/watch?v=uB6pYdO7Dr8) 那樣多重樂器 looping
 
 # 設計目標：
 * 實用
@@ -65,4 +65,4 @@ Welcome to the whiteTooth (白牙) wiki!
 ![Oringinal outllok](https://github.com/shelandy/whiteTooth/blob/main/toyPiano2Orign.jpg)
 
 ## 改裝後
-
+![after hacking ](https://github.com/shelandy/whiteTooth/blob/main/whiteTeeth.png)
