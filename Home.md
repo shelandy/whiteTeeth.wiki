@@ -62,6 +62,7 @@ Welcome to the whiteTooth (白牙) wiki!
 
 # 外型概念
 ## 改裝前
+![Oringinal outllok](https://github.com/shelandy/whiteTooth/blob/main/toyPiano2Orign.jpg)
 
 ## 改裝後
 
