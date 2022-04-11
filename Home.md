@@ -1,4 +1,4 @@
-Welcome to the whiteTooth (白牙) wiki!
+Welcome to the whiteTeeth (白牙) wiki!
 
 白牙是一個loop/鼓點機器/midi 控制器設計
 
