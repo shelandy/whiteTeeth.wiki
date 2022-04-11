@@ -34,7 +34,7 @@ Welcome to the whiteTooth (白牙) wiki!
 
 新增 I/O
 * 加入 midi in/out/through? (through 傳遞指定 GM 音色號碼給外接合成器 ) 
-* 3 位數 (LED/或者1624 字元型LCD 液晶顯示器) : 顯示當下GM 音色號碼/音量之類數位資訊 
+* 3 位數 (LED/或者1602 字元型液晶顯示器) : 顯示當下GM 音色號碼/音量之類數位資訊 
 * 2 插頭： 
   ** serial/USB 讓 Arduino 連接電腦midi port
   ** USB 充電  
@@ -57,7 +57,7 @@ Welcome to the whiteTooth (白牙) wiki!
 # 零件成本
 * 台北光華商場的源達 74HC165/74HC595 約莫10 個，一個15 台幣。光IC 就 150 （應該要找更便宜的來源） 
 * Arduino Uno 或其他開發板
-* 至少要40 多個LED 跟 字元型LCD 液晶顯示器
+* 至少要40 多個LED 跟 字元型液晶顯示器
 * USB 頭/PCB/電阻/midi 頭（可從AT 鍵盤回收）/ ...  
 
 # 外型概念
